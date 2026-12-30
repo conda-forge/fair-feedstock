@@ -1,5 +1,5 @@
 {% set name = "fair" %}
-{% set version = "2.2.5" %}
+{% set version = "2.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: adfe2262f9acb937fa1731b1eeac960e91ee8722bc6424a015dfdd9690ad8508
+  sha256: 705302e4c0f17ffbf8482c047993a51d5e91b7b63d7cf18f6184a34ec99bd579
 
 build:
   number: 0
